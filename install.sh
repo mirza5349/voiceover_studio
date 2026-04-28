@@ -17,8 +17,8 @@ mkdir -p "$DESKTOP_DIR"
 cat > "$DESKTOP_FILE" << EOL
 [Desktop Entry]
 Version=1.0
-Name=Sybrotix Voice Studio
-Comment=Offline Desktop Text to Speech Studio powered by Kokoro
+Name=Voiceover Studio
+Comment=Modern Text to Speech Studio powered by edge-tts and Kokoro
 Exec=$SCRIPT_DIR/launch.sh
 Icon=utilities-terminal
 Terminal=true
@@ -28,5 +28,5 @@ EOL
 
 chmod +x "$DESKTOP_FILE"
 
-echo "Done! You can now find 'Sybrotix Voice Studio' in your Ubuntu application menu!"
-echo "(Or hit the Windows/Super key and type 'Sybrotix')"
+echo "Done! You can now find 'Voiceover Studio' in your Ubuntu application menu!"
+echo "(Or hit the Windows/Super key and type 'Voiceover')"

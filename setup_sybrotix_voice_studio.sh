@@ -10,6 +10,7 @@ echo "================================================"
 
 INSTALL_DIR="$HOME/.sybrotix-voice-studio"
 DESKTOP_DIR="$HOME/.local/share/applications"
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
 
 echo "Checking system dependencies bounds..."
 # Ensure Python3 and venv modules are present
@@ -155,6 +156,11 @@ with gr.Blocks(title="Sybrotix Voice Studio", theme=gr.themes.Soft()) as demo:
 if __name__ == "__main__":
     demo.launch(server_name="127.0.0.1", server_port=7860, share=False, inbrowser=True)
 EOF_PYTHON
+
+if [ -f "$SCRIPT_DIR/app.py" ]; then
+    echo "Using upgraded application UI from repository source..."
+    cp "$SCRIPT_DIR/app.py" app.py
+fi
 
 # Write launch.sh
 cat > launch.sh << 'EOF_BASH'
