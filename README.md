@@ -1,4 +1,6 @@
 # Voiceover Studio
+<img width="1848" height="928" alt="image" src="https://github.com/user-attachments/assets/ab7ab28e-ac56-4c7b-bbbd-f58b7fbf53cf" />
+
 
 Voiceover Studio is a desktop-grade text-to-speech voiceover dashboard built around a
 FastAPI backend and a React + Vite + Tailwind frontend. It uses Microsoft's free
